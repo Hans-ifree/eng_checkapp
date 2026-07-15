@@ -1,0 +1,562 @@
+[
+  {
+    "day": 1,
+    "english": "Working from home isn't for me.",
+    "korean": "재택근무는 나와 맞지 않아.",
+    "focus": "isn't for me",
+    "note": "for를 이용해 취향·적합성 말하기"
+  },
+  {
+    "day": 2,
+    "english": "I can't wait to move into the new house.",
+    "korean": "새 집으로 이사할 날이 너무 기다려져.",
+    "focus": "can't wait to",
+    "note": "can't wait to로 기대감 표현하기"
+  },
+  {
+    "day": 3,
+    "english": "Do you mind keeping it a bit short?",
+    "korean": "조금 짧게 해 주실래요?",
+    "focus": "Do you mind",
+    "note": "mind로 조심스럽게 양해 구하기"
+  },
+  {
+    "day": 4,
+    "english": "Everything is getting super expensive.",
+    "korean": "모든 게 엄청 비싸지고 있어.",
+    "focus": "super",
+    "note": "super로 강하게 강조하기"
+  },
+  {
+    "day": 5,
+    "english": "How do you feel about buying something second-hand, like a used car?",
+    "korean": "중고차 같은 중고 물건을 사는 것에 대해 어떻게 생각해?",
+    "focus": "How do you feel about",
+    "note": "상대의 생각이나 감정 묻기"
+  },
+  {
+    "day": 6,
+    "english": "There is nothing like camping to recharge your batteries.",
+    "korean": "재충전하는 데는 캠핑만 한 게 없어.",
+    "focus": "There is nothing like",
+    "note": "무엇이 최고라고 강조하기"
+  },
+  {
+    "day": 7,
+    "english": "I am up for anything, as long as it's not too spicy.",
+    "korean": "너무 맵지만 않으면 뭐든 좋아.",
+    "focus": "up for anything",
+    "note": "제안에 열려 있음을 표현하기"
+  },
+  {
+    "day": 8,
+    "english": "I don't feel quite right today.",
+    "korean": "오늘 몸 상태가 썩 좋지 않아.",
+    "focus": "don't feel quite right",
+    "note": "몸 상태가 좋지 않다고 말하기"
+  },
+  {
+    "day": 9,
+    "english": "Would you like me to grab you some coffee while I'm at Starbucks?",
+    "korean": "내가 스타벅스에 있는 동안 커피 좀 사다 줄까?",
+    "focus": "Would you like me to",
+    "note": "공손하게 도움을 제안하기"
+  },
+  {
+    "day": 10,
+    "english": "What price range do you have in mind?",
+    "korean": "어느 정도 가격대를 생각하고 계세요?",
+    "focus": "have in mind",
+    "note": "생각해 둔 선택이나 조건 묻기"
+  },
+  {
+    "day": 31,
+    "english": "Think of it as a compliment.",
+    "korean": "그걸 칭찬이라고 생각해.",
+    "focus": "Think of it as",
+    "note": "think of A as B로 비유·관점 나타내기"
+  },
+  {
+    "day": 32,
+    "english": "That explains why you have a southern accent.",
+    "korean": "그래서 네가 남부 억양을 쓰는구나.",
+    "focus": "That explains why",
+    "note": "새로 이해한 이유를 표현하기"
+  },
+  {
+    "day": 33,
+    "english": "I just wanted to make sure we are still on for tonight.",
+    "korean": "오늘 밤 약속이 그대로인지 확인하고 싶었어.",
+    "focus": "make sure",
+    "note": "용건과 확인 목적을 부드럽게 말하기"
+  },
+  {
+    "day": 34,
+    "english": "I look forward to hearing from you.",
+    "korean": "연락 기다리겠습니다.",
+    "focus": "look forward to",
+    "note": "기대하거나 고대하는 일 말하기"
+  },
+  {
+    "day": 35,
+    "english": "What is it like working as an Analytical Lead at Google?",
+    "korean": "구글에서 분석 책임자로 일하는 건 어때요?",
+    "focus": "What is it like",
+    "note": "경험이나 느낌을 자연스럽게 묻기"
+  },
+  {
+    "day": 36,
+    "english": "I'd like to get this steak cooked a little more.",
+    "korean": "이 스테이크를 조금 더 익혀 주세요.",
+    "focus": "get this steak cooked",
+    "note": "get + 목적어 + 과거분사로 의뢰하기"
+  },
+  {
+    "day": 37,
+    "english": "What are you up to tomorrow night?",
+    "korean": "내일 밤에 뭐 해?",
+    "focus": "What are you up to",
+    "note": "상대의 계획이나 현재 활동 묻기"
+  },
+  {
+    "day": 38,
+    "english": "You caught me just in time.",
+    "korean": "딱 제때 연락했네.",
+    "focus": "caught me just in time",
+    "note": "연락·만남의 타이밍 말하기"
+  },
+  {
+    "day": 39,
+    "english": "Is that for here or to go?",
+    "korean": "드시고 가시나요, 포장하시나요?",
+    "focus": "for here or to go",
+    "note": "카페나 식당에서 먹을 장소 묻기"
+  },
+  {
+    "day": 40,
+    "english": "How about we meet at Sookmyung Women's University Station?",
+    "korean": "숙대입구역에서 만나는 건 어때?",
+    "focus": "How about we",
+    "note": "How about으로 의견 제안하기"
+  },
+  {
+    "day": 41,
+    "english": "I got you a coffee!",
+    "korean": "커피 사 왔어!",
+    "focus": "got you",
+    "note": "get으로 무엇을 가져다주었다고 말하기"
+  },
+  {
+    "day": 42,
+    "english": "I'm good.",
+    "korean": "괜찮아요. (정중한 거절)",
+    "focus": "I'm good",
+    "note": "권유를 자연스럽고 정중하게 거절하기"
+  },
+  {
+    "day": 43,
+    "english": "You figured that out right away.",
+    "korean": "그걸 바로 알아냈네.",
+    "focus": "figured that out",
+    "note": "figure out으로 알아내거나 해결하기"
+  },
+  {
+    "day": 44,
+    "english": "I could really use a cup of coffee.",
+    "korean": "커피 한 잔이 정말 필요해.",
+    "focus": "could really use",
+    "note": "필요성을 넌지시 표현하기"
+  },
+  {
+    "day": 45,
+    "english": "It's nice of you to say so.",
+    "korean": "그렇게 말해 주니 고마워.",
+    "focus": "nice of you to say so",
+    "note": "칭찬에 감사하며 답하기"
+  },
+  {
+    "day": 46,
+    "english": "I can't complain at all.",
+    "korean": "전혀 불평할 건 없어.",
+    "focus": "can't complain",
+    "note": "상황이 나쁘지 않다고 말하기"
+  },
+  {
+    "day": 47,
+    "english": "You owe me five bucks.",
+    "korean": "나한테 5달러 갚아야 해.",
+    "focus": "owe me",
+    "note": "갚아야 할 돈이나 신세 말하기"
+  },
+  {
+    "day": 48,
+    "english": "I feel the same way.",
+    "korean": "나도 같은 생각이야.",
+    "focus": "feel the same way",
+    "note": "동감이나 같은 감정 표현하기"
+  },
+  {
+    "day": 49,
+    "english": "Transferring twice feels like a huge hassle.",
+    "korean": "두 번 환승하는 건 정말 번거롭게 느껴져.",
+    "focus": "a huge hassle",
+    "note": "hassle로 번거로움 표현하기"
+  },
+  {
+    "day": 50,
+    "english": "That's just how things work here.",
+    "korean": "여기는 원래 일이 그렇게 돌아가.",
+    "focus": "how things work",
+    "note": "관행이나 작동 방식을 설명하기"
+  },
+  {
+    "day": 51,
+    "english": "I want to get better at golf.",
+    "korean": "골프를 더 잘하고 싶어.",
+    "focus": "get better at",
+    "note": "어떤 일을 더 잘하고 싶은 마음 표현하기"
+  },
+  {
+    "day": 52,
+    "english": "I can't seem to find the time to exercise.",
+    "korean": "운동할 시간을 도무지 못 내겠어.",
+    "focus": "can't seem to find the time",
+    "note": "시간을 내기 어렵다고 말하기"
+  },
+  {
+    "day": 53,
+    "english": "Daiso has pretty good products for its prices.",
+    "korean": "다이소는 가격에 비해 제품이 꽤 좋아.",
+    "focus": "for its prices",
+    "note": "for로 기준 대비 평가하기"
+  },
+  {
+    "day": 54,
+    "english": "Let's catch up over lunch.",
+    "korean": "점심 먹으면서 밀린 얘기하자.",
+    "focus": "catch up over",
+    "note": "식사·음료를 함께하며 이야기하기"
+  },
+  {
+    "day": 55,
+    "english": "Swing by my place for coffee before work.",
+    "korean": "출근 전에 우리 집에 잠깐 들러서 커피 마셔.",
+    "focus": "Swing by",
+    "note": "swing by로 잠깐 들르기"
+  },
+  {
+    "day": 56,
+    "english": "I'm afraid I already have plans.",
+    "korean": "미안하지만 이미 약속이 있어.",
+    "focus": "I'm afraid",
+    "note": "일정이 있음을 미안하게 전달하기"
+  },
+  {
+    "day": 57,
+    "english": "Money is a bit tight right now.",
+    "korean": "지금은 돈 사정이 좀 빠듯해.",
+    "focus": "Money is a bit tight",
+    "note": "경제적으로 여유가 없다고 말하기"
+  },
+  {
+    "day": 58,
+    "english": "What are the hours like?",
+    "korean": "근무 시간은 어때요?",
+    "focus": "What are the hours like",
+    "note": "근무·영업 시간을 묻기"
+  },
+  {
+    "day": 59,
+    "english": "I have a lot on my plate at work, but it's nothing I can't handle.",
+    "korean": "직장에서 할 일이 많지만 감당 못 할 정도는 아니야.",
+    "focus": "nothing I can't handle",
+    "note": "handle로 감당 가능함을 표현하기"
+  },
+  {
+    "day": 60,
+    "english": "That calls for a party!",
+    "korean": "그건 파티할 일이네!",
+    "focus": "calls for",
+    "note": "어떤 상황에 필요한 행동 말하기"
+  },
+  {
+    "day": 61,
+    "english": "I'm sorry. I didn't catch that.",
+    "korean": "미안해요, 잘 못 들었어요.",
+    "focus": "didn't catch that",
+    "note": "상대의 말을 못 들었다고 말하기"
+  },
+  {
+    "day": 62,
+    "english": "No wonder you look so refreshed.",
+    "korean": "그래서 그렇게 생기 있어 보이는구나.",
+    "focus": "No wonder",
+    "note": "판단의 이유를 새롭게 이해하기"
+  },
+  {
+    "day": 63,
+    "english": "I can't think of the right thing to say.",
+    "korean": "무슨 말을 해야 할지 적절한 말이 생각나지 않아.",
+    "focus": "can't think of",
+    "note": "알맞은 것이 생각나지 않을 때 쓰기"
+  },
+  {
+    "day": 64,
+    "english": "New Year's is just around the corner. Are you going to your parents' house, by the way?",
+    "korean": "새해가 코앞이네. 그런데 부모님 댁에 갈 거야?",
+    "focus": "by the way",
+    "note": "by the way로 화제를 자연스럽게 덧붙이기"
+  },
+  {
+    "day": 65,
+    "english": "I wasn't aware of the time.",
+    "korean": "시간 가는 줄 몰랐어.",
+    "focus": "wasn't aware of",
+    "note": "무언가를 인지하지 못했다고 말하기"
+  },
+  {
+    "day": 66,
+    "english": "I think I will have to let you go.",
+    "korean": "이제 전화를 끊어야 할 것 같아.",
+    "focus": "have to let you go",
+    "note": "통화를 부드럽게 마무리하기"
+  },
+  {
+    "day": 67,
+    "english": "Lunar New Year is less than a week away.",
+    "korean": "설날이 일주일도 안 남았어.",
+    "focus": "less than a week away",
+    "note": "away로 남은 시간·거리 말하기"
+  },
+  {
+    "day": 68,
+    "english": "I don't have time to grab lunch. I'm behind on work.",
+    "korean": "점심 먹을 시간이 없어. 일이 밀렸어.",
+    "focus": "behind on work",
+    "note": "일이나 일정이 밀린 상황 말하기"
+  },
+  {
+    "day": 69,
+    "english": "That's for sure.",
+    "korean": "그건 확실해.",
+    "focus": "for sure",
+    "note": "상대의 말에 강하게 공감하기"
+  },
+  {
+    "day": 70,
+    "english": "You can't go wrong with black.",
+    "korean": "검정색을 고르면 실패할 일이 없어.",
+    "focus": "can't go wrong with",
+    "note": "안전하고 좋은 선택을 추천하기"
+  },
+  {
+    "day": 71,
+    "english": "Let's go out for some fresh air.",
+    "korean": "바람 좀 쐬러 나가자.",
+    "focus": "for some fresh air",
+    "note": "for로 행동의 목적 나타내기"
+  },
+  {
+    "day": 72,
+    "english": "What is this about? Is this about my test results?",
+    "korean": "무슨 일이에요? 제 검사 결과 때문인가요?",
+    "focus": "What is this about",
+    "note": "about으로 용건이나 이유 묻기"
+  },
+  {
+    "day": 73,
+    "english": "That sounds like an even better plan to me.",
+    "korean": "내겐 그게 훨씬 더 좋은 계획처럼 들려.",
+    "focus": "sounds like",
+    "note": "sound로 인상이나 판단 표현하기"
+  },
+  {
+    "day": 74,
+    "english": "It's not like we are in a serious relationship or anything.",
+    "korean": "우리가 진지하게 사귀는 사이인 것도 아니잖아.",
+    "focus": "It's not like",
+    "note": "오해를 완화하며 '그런 것은 아니다'라고 말하기"
+  },
+  {
+    "day": 75,
+    "english": "Are you sure you don't want to try my sushi? It's really good.",
+    "korean": "내 초밥 정말 안 먹어 볼 거야? 정말 맛있어.",
+    "focus": "Are you sure you don't want to",
+    "note": "상대의 의사를 한 번 더 확인하기"
+  },
+  {
+    "day": 76,
+    "english": "Sorry about earlier. My phone died.",
+    "korean": "아까는 미안해. 휴대폰 배터리가 나갔어.",
+    "focus": "Sorry about earlier",
+    "note": "미안한 일을 짧고 자연스럽게 설명하기"
+  },
+  {
+    "day": 77,
+    "english": "We are not there yet.",
+    "korean": "아직 그 단계까지는 아니야.",
+    "focus": "not there yet",
+    "note": "기준이나 단계에 아직 도달하지 않았다고 말하기"
+  },
+  {
+    "day": 78,
+    "english": "I forgot my phone charger at work.",
+    "korean": "휴대폰 충전기를 회사에 두고 왔어.",
+    "focus": "forgot my phone charger at work",
+    "note": "forget으로 물건을 두고 왔다고 말하기"
+  },
+  {
+    "day": 79,
+    "english": "I have never seen anything like this.",
+    "korean": "이런 건 한 번도 본 적이 없어.",
+    "focus": "never seen anything like this",
+    "note": "처음 겪는 놀라운 상황 표현하기"
+  },
+  {
+    "day": 80,
+    "english": "I am at Hansot, picking up dinner.",
+    "korean": "나 한솥에서 저녁을 포장하고 있어.",
+    "focus": "at Hansot, picking up dinner",
+    "note": "어디에서 무엇을 하는지 함께 전달하기"
+  },
+  {
+    "day": 81,
+    "english": "I thought maybe we could cancel the reservation and just stay at home.",
+    "korean": "예약을 취소하고 그냥 집에 있을까 생각했어.",
+    "focus": "I thought maybe we could",
+    "note": "의도나 제안을 조심스럽게 전달하기"
+  },
+  {
+    "day": 82,
+    "english": "I took a painkiller, but that didn't relieve my migraine.",
+    "korean": "진통제를 먹었지만 그걸로 편두통이 가라앉지 않았어.",
+    "focus": "that didn't relieve",
+    "note": "that을 주어로 앞의 행동·상황 가리키기"
+  },
+  {
+    "day": 83,
+    "english": "I am not really interested in buying another insurance plan.",
+    "korean": "다른 보험 상품을 사는 데 별로 관심 없어.",
+    "focus": "interested in",
+    "note": "관심 여부를 자연스럽게 표현하기"
+  },
+  {
+    "day": 84,
+    "english": "Hey, have you got a minute? I'd like to show you the logo I've been working on.",
+    "korean": "잠깐 시간 있어? 내가 작업 중인 로고를 보여 주고 싶어.",
+    "focus": "have you got a minute",
+    "note": "상대에게 잠깐 시간이 있는지 묻기"
+  },
+  {
+    "day": 85,
+    "english": "Are you familiar with Myungrang Hotdogs?",
+    "korean": "명랑핫도그를 잘 알아?",
+    "focus": "Are you familiar with",
+    "note": "대상에 익숙하거나 알고 있는지 묻기"
+  },
+  {
+    "day": 86,
+    "english": "I haven't been to Yongnidangil, either.",
+    "korean": "나도 용리단길에 가 본 적 없어.",
+    "focus": "either",
+    "note": "부정문에서 '나도 역시' 표현하기"
+  },
+  {
+    "day": 87,
+    "english": "I get a regular salary, unlike other salespeople.",
+    "korean": "나는 다른 영업사원들과 달리 정기적인 월급을 받아.",
+    "focus": "unlike",
+    "note": "unlike로 대조·비교 나타내기"
+  },
+  {
+    "day": 88,
+    "english": "In America, hospital stays are unusually expensive.",
+    "korean": "미국에서는 입원비가 유난히 비싸.",
+    "focus": "unusually",
+    "note": "일반적이지 않은 정도를 표현하기"
+  },
+  {
+    "day": 89,
+    "english": "Please let me drive you home. I insist.",
+    "korean": "내가 집까지 태워다 줄게. 꼭 그렇게 할게.",
+    "focus": "I insist",
+    "note": "강한 의사나 주장을 예의 있게 표현하기"
+  },
+  {
+    "day": 90,
+    "english": "I like what you have going on here in the living room.",
+    "korean": "거실을 이렇게 꾸민 게 마음에 들어.",
+    "focus": "what you have going on",
+    "note": "명사절로 눈앞의 구성이나 상황 가리키기"
+  },
+  {
+    "day": 91,
+    "english": "10 million won is relatively cheap for a used car, but it's still expensive for me.",
+    "korean": "중고차치고 천만 원은 비교적 싸지만, 내겐 여전히 비싸.",
+    "focus": "relatively",
+    "note": "relatively로 비교 기준에 따른 정도 말하기"
+  },
+  {
+    "day": 92,
+    "english": "I think I got this back pain from sitting at a desk all day.",
+    "korean": "하루 종일 책상에 앉아 있어서 허리가 아픈 것 같아.",
+    "focus": "from sitting",
+    "note": "from으로 원인 나타내기"
+  },
+  {
+    "day": 93,
+    "english": "My hair gets really messy when it rains.",
+    "korean": "비가 오면 머리가 정말 엉망이 돼.",
+    "focus": "when it rains",
+    "note": "when으로 조건이나 상황 연결하기"
+  },
+  {
+    "day": 94,
+    "english": "We're planning on going to Busan this weekend for Christmas.",
+    "korean": "이번 주말 크리스마스에 부산에 갈 계획이야.",
+    "focus": "planning on",
+    "note": "plan on으로 계획 말하기"
+  },
+  {
+    "day": 95,
+    "english": "I'm afraid the item you're looking for is out of stock.",
+    "korean": "죄송하지만 찾으시는 상품은 품절입니다.",
+    "focus": "I'm afraid",
+    "note": "불편한 소식을 미안하게 전달하기"
+  },
+  {
+    "day": 96,
+    "english": "I don't drive nowadays unless I really have to.",
+    "korean": "요즘은 정말 운전해야 할 때가 아니면 운전하지 않아.",
+    "focus": "unless",
+    "note": "unless로 예외 조건 나타내기"
+  },
+  {
+    "day": 97,
+    "english": "That is a great price. I'm afraid I already have a decent massage chair, though.",
+    "korean": "가격은 정말 좋네요. 하지만 이미 괜찮은 안마의자가 있어요.",
+    "focus": "though",
+    "note": "문장 끝의 though로 반대·대조 덧붙이기"
+  },
+  {
+    "day": 98,
+    "english": "Minsu said he spends 33,000 won on his haircut. That doesn't make sense to me.",
+    "korean": "민수는 머리 자르는 데 3만 3천 원을 쓴대. 난 이해가 안 돼.",
+    "focus": "make sense",
+    "note": "make sense로 이해·타당성 표현하기"
+  },
+  {
+    "day": 99,
+    "english": "I don't think things are gonna work out between them.",
+    "korean": "두 사람 사이가 잘될 것 같지 않아.",
+    "focus": "I don't think",
+    "note": "부정 의견을 완곡하게 전달하기"
+  },
+  {
+    "day": 100,
+    "english": "I'm not quite sure if I am doing it right.",
+    "korean": "내가 제대로 하고 있는지 확신이 잘 안 서.",
+    "focus": "not quite sure",
+    "note": "quite로 확신의 강도를 부드럽게 조절하기"
+  }
+]
